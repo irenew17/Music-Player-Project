@@ -8,21 +8,29 @@ body,
 }
 
 :root {
-  --light-blue: #2998ff;
-  --light-orange: #ff7730;
-  --h1: 7.594rem;
-  --h2: 5.063rem;
-  --primary: var(--light-blue);
+  --light: #b7dafc;
+  --dark: #2e547a;
+  --h1: 7rem;
+  --h2: 5rem;
+  --primary: var(--light);
 }
-h1 {
+body {
   background-color: var(--primary);
 }
 .light {
-  --primary: var(--light-blue);
+  --primary: var(--light);
 }
 .dark {
-  --primary: var(--light-orange);
+  --primary: var(--light);
 }
-.card-header {
+#title-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  width: 100vw;
+}
+.title-header {
   font-size: var(--h1);
 }
