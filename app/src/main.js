@@ -1,3 +1,6 @@
+import "./style.css";
+import "@fortawesome/fontawesome-free/css/all.min.css";
+
 document.querySelector("body").classList.add("dark");
 
 function swap() {
