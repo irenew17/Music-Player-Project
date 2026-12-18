@@ -14,17 +14,17 @@ function swap() {
   if (document.querySelector("body").classList.contains("dark")) {
     document.querySelector("body").classList.remove("dark");
     document.querySelector("body").classList.add("light");
-    document.querySelector("button").textContent.remove();
-    document.querySelector("button").textContent.add("dark");
+    document.querySelector("#theme").textContent.remove();
+    document.querySelector("#theme").textContent.add("dark");
   } else {
     document.querySelector("body").classList.remove("light");
     document.querySelector("body").classList.add("dark");
-    document.querySelector("button").textContent.remove();
-    document.querySelector("button").textContent.add("light");
+    document.querySelector("#theme").textContent.remove();
+    document.querySelector("#theme").textContent.add("light");
   }
 }
 
-document.querySelector("button").addEventListener("click", swap);
+document.querySelector("#theme").addEventListener("click", swap);
 
 let song = document.querySelector("audio");
 document.querySelector("form").addEventListener("submit", function (event) {
@@ -35,3 +35,7 @@ document.querySelector("form").addEventListener("submit", function (event) {
   console.log(audioLink);
   song.src = audioLink;
 });
+
+const liked = [];
+
+document.querySelector("");
